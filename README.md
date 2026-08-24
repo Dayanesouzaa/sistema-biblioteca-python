@@ -1,5 +1,7 @@
 # 📚 Sistema de Biblioteca em Python
 
+![Sistema de Biblioteca](biblioteca.png)
+
 Sistema de biblioteca desenvolvido em Python com o objetivo de praticar conceitos de Programação Orientada a Objetos (POO).
 
 ## 🎯 Objetivo
